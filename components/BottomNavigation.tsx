@@ -3,7 +3,8 @@ import { Platform, Pressable, Text, View } from "react-native";
 import { Ionicons } from "@expo/vector-icons";
 import type { Tabs } from "expo-router";
 import * as Haptics from "expo-haptics";
-import { COLORS, TAB_ITEMS } from "@/constants";
+import { COLORS, TAB_ITEMS, TRANSLATIONS } from "@/constants";
+import { useUserStore } from "@/store";
 
 type CustomTabBarProps = Parameters<
   NonNullable<React.ComponentProps<typeof Tabs>["tabBar"]>
@@ -15,6 +16,8 @@ export function BottomNavigation({
   navigateToTab,
   insets,
 }: CustomTabBarProps) {
+  const language = useUserStore((state) => state.preferences.language ?? "en");
+  const tabLabels = TRANSLATIONS[language].tabs;
   const bottomPadding = Math.max(insets.bottom, 10);
 
   return (
@@ -85,7 +88,7 @@ export function BottomNavigation({
                   isFocused ? "text-accent" : "text-txt-muted"
                 }`}
               >
-                {tabConfig.label}
+                {tabLabels[tabConfig.name]}
               </Text>
             </Pressable>
           );

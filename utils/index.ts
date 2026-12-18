@@ -1,2 +1,1 @@
-// Formatting, date, volume, and workout helper utilities.
-export {};
+export { calculateWorkoutStreak } from "./streak";
