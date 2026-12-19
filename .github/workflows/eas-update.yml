@@ -29,4 +29,4 @@ jobs:
       - name: Publish Android preview update
         env:
           EXPO_TOKEN: ${{ secrets.EXPO_TOKEN }}
-        run: npx eas-cli@latest update --branch preview --environment preview --platform android --non-interactive
+        run: npx eas-cli@latest update --branch preview --environment preview --platform android --non-interactive --message "Auto update (${{ github.sha }})"
