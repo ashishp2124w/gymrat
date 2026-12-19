@@ -53,6 +53,10 @@ export const EXERCISE_PREVIEW_MAP: Record<string, ExercisePreviewMeta> = {
   "db-curl": { id: "db-curl", name: "Dumbbell Bicep Curl", muscleGroup: "biceps" },
   "bodyweight-squats": { id: "bodyweight-squats", name: "Bodyweight Squats", muscleGroup: "legs" },
   "crunches": { id: "crunches", name: "Crunches", muscleGroup: "core" },
+  "reverse-crunch": { id: "reverse-crunch", name: "Reverse Crunch", muscleGroup: "core" },
+  "dead-bug": { id: "dead-bug", name: "Dead Bug", muscleGroup: "core" },
+  "bicycle-crunch": { id: "bicycle-crunch", name: "Bicycle Crunch", muscleGroup: "core" },
+  "cable-crunch": { id: "cable-crunch", name: "Cable Crunch", muscleGroup: "core" },
 };
 
 export const WORKOUT_PLANS: WorkoutPlan[] = [
@@ -112,6 +116,7 @@ export const WORKOUT_PLANS: WorkoutPlan[] = [
           { exerciseId: "leg-extension", sets: 3, reps: "12-15", restSeconds: 60 },
           { exerciseId: "leg-curl", sets: 3, reps: "12", restSeconds: 60 },
           { exerciseId: "calf-raises", sets: 4, reps: "15", restSeconds: 45 },
+          { exerciseId: "hanging-leg-raise", sets: 3, reps: "12", restSeconds: 60 },
         ],
       },
       {
@@ -154,6 +159,8 @@ export const WORKOUT_PLANS: WorkoutPlan[] = [
           { exerciseId: "leg-curl", sets: 3, reps: "12", restSeconds: 60 },
           { exerciseId: "leg-extension", sets: 3, reps: "12-15", restSeconds: 60 },
           { exerciseId: "calf-raises", sets: 4, reps: "15", restSeconds: 45 },
+          { exerciseId: "plank", sets: 3, reps: "45s", restSeconds: 45 },
+          { exerciseId: "reverse-crunch", sets: 3, reps: "15", restSeconds: 45 },
         ],
       },
       {
@@ -222,6 +229,7 @@ export const WORKOUT_PLANS: WorkoutPlan[] = [
           { exerciseId: "leg-extension", sets: 3, reps: "12-15", restSeconds: 60 },
           { exerciseId: "leg-curl", sets: 3, reps: "12", restSeconds: 60 },
           { exerciseId: "calf-raises", sets: 4, reps: "15", restSeconds: 45 },
+          { exerciseId: "hanging-leg-raise", sets: 3, reps: "12", restSeconds: 60 },
         ],
       },
       {
@@ -266,6 +274,8 @@ export const WORKOUT_PLANS: WorkoutPlan[] = [
           { exerciseId: "bulgarian-split-squat", sets: 3, reps: "10/leg", restSeconds: 75 },
           { exerciseId: "leg-curl", sets: 3, reps: "12", restSeconds: 60 },
           { exerciseId: "calf-raises", sets: 4, reps: "15", restSeconds: 45 },
+          { exerciseId: "cable-crunch", sets: 3, reps: "15", restSeconds: 60 },
+          { exerciseId: "plank", sets: 3, reps: "45s", restSeconds: 45 },
         ],
       },
       {
@@ -320,7 +330,7 @@ export const WORKOUT_PLANS: WorkoutPlan[] = [
         id: "bro-wed",
         dayOfWeek: "Wednesday",
         title: "Shoulders",
-        focus: ["shoulders"],
+        focus: ["shoulders", "core"],
         estimatedMinutes: 45,
         isRestDay: false,
         exercises: [
@@ -329,6 +339,7 @@ export const WORKOUT_PLANS: WorkoutPlan[] = [
           { exerciseId: "front-raise", sets: 3, reps: "12", restSeconds: 60 },
           { exerciseId: "reverse-pec-deck", sets: 3, reps: "15", restSeconds: 60 },
           { exerciseId: "shrugs", sets: 3, reps: "15", restSeconds: 60 },
+          { exerciseId: "hanging-leg-raise", sets: 3, reps: "12", restSeconds: 60 },
         ],
       },
       {
@@ -373,7 +384,8 @@ export const WORKOUT_PLANS: WorkoutPlan[] = [
         exercises: [
           { exerciseId: "incline-walk", sets: 1, reps: "25 min", restSeconds: 0 },
           { exerciseId: "stretching", sets: 1, reps: "15 min", restSeconds: 0 },
-          { exerciseId: "plank", sets: 3, reps: "60s", restSeconds: 45 },
+          { exerciseId: "plank", sets: 3, reps: "45s", restSeconds: 45 },
+          { exerciseId: "reverse-crunch", sets: 3, reps: "15", restSeconds: 45 },
         ],
       },
       {
@@ -420,6 +432,7 @@ export const WORKOUT_PLANS: WorkoutPlan[] = [
           { exerciseId: "romanian-deadlift", sets: 3, reps: "10", restSeconds: 90 },
           { exerciseId: "leg-curl", sets: 3, reps: "12", restSeconds: 60 },
           { exerciseId: "calf-raises", sets: 4, reps: "15", restSeconds: 45 },
+          { exerciseId: "hanging-leg-raise", sets: 3, reps: "12", restSeconds: 60 },
         ],
       },
       {
@@ -457,7 +470,8 @@ export const WORKOUT_PLANS: WorkoutPlan[] = [
           { exerciseId: "hip-thrust", sets: 4, reps: "10", restSeconds: 90 },
           { exerciseId: "leg-press", sets: 3, reps: "12", restSeconds: 90 },
           { exerciseId: "lunges", sets: 3, reps: "12/leg", restSeconds: 75 },
-          { exerciseId: "plank", sets: 3, reps: "60s", restSeconds: 45 },
+          { exerciseId: "plank", sets: 3, reps: "45s", restSeconds: 45 },
+          { exerciseId: "reverse-crunch", sets: 3, reps: "15", restSeconds: 45 },
         ],
       },
       {
@@ -501,6 +515,7 @@ export const WORKOUT_PLANS: WorkoutPlan[] = [
           { exerciseId: "shoulder-press", sets: 3, reps: "10", restSeconds: 90 },
           { exerciseId: "barbell-curl", sets: 3, reps: "12", restSeconds: 60 },
           { exerciseId: "triceps-pushdown", sets: 3, reps: "12", restSeconds: 60 },
+          { exerciseId: "plank", sets: 3, reps: "45s", restSeconds: 45 },
         ],
       },
       {
@@ -533,6 +548,7 @@ export const WORKOUT_PLANS: WorkoutPlan[] = [
           { exerciseId: "leg-curl", sets: 3, reps: "12", restSeconds: 60 },
           { exerciseId: "face-pulls", sets: 3, reps: "15", restSeconds: 60 },
           { exerciseId: "preacher-curl", sets: 3, reps: "10-12", restSeconds: 60 },
+          { exerciseId: "hanging-leg-raise", sets: 3, reps: "12", restSeconds: 60 },
         ],
       },
       {
@@ -565,6 +581,7 @@ export const WORKOUT_PLANS: WorkoutPlan[] = [
           { exerciseId: "romanian-deadlift", sets: 3, reps: "10", restSeconds: 90 },
           { exerciseId: "lateral-raises", sets: 3, reps: "15", restSeconds: 60 },
           { exerciseId: "hammer-curl", sets: 3, reps: "12", restSeconds: 60 },
+          { exerciseId: "reverse-crunch", sets: 3, reps: "15", restSeconds: 45 },
         ],
       },
       {
@@ -650,9 +667,9 @@ export const WORKOUT_PLANS: WorkoutPlan[] = [
           { exerciseId: "shoulder-press", sets: 3, reps: "12", restSeconds: 75 },
           { exerciseId: "lateral-raises", sets: 3, reps: "15", restSeconds: 60 },
           { exerciseId: "reverse-pec-deck", sets: 3, reps: "15", restSeconds: 60 },
-          { exerciseId: "plank", sets: 3, reps: "45s", restSeconds: 45 },
-          { exerciseId: "crunches", sets: 3, reps: "15", restSeconds: 45 },
-          { exerciseId: "hanging-leg-raise", sets: 3, reps: "10", restSeconds: 60 },
+          { exerciseId: "plank", sets: 2, reps: "30s", restSeconds: 45 },
+          { exerciseId: "crunches", sets: 2, reps: "12", restSeconds: 45 },
+          { exerciseId: "dead-bug", sets: 2, reps: "10/side", restSeconds: 45 },
         ],
       },
       {

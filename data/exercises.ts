@@ -1056,6 +1056,39 @@ export const EXERCISES: Exercise[] = [
     commonMistakes: ["Pulling on the neck with your hands"],
     alternatives: ["plank", "cable-crunch"],
   },
+  {
+    id: "reverse-crunch",
+    name: "Reverse Crunch",
+    muscleGroup: "core",
+    equipment: "bodyweight",
+    difficulty: "beginner",
+    defaultSets: 3,
+    defaultReps: "15",
+    restSeconds: 45,
+    instructions: [
+      "Lie on your back with knees bent at 90 degrees and hands at your sides.",
+      "Curl your hips off the floor toward your chest using your lower abs.",
+      "Lower slowly without swinging.",
+    ],
+    commonMistakes: ["Using leg momentum instead of abs"],
+    alternatives: ["hanging-leg-raise", "plank"],
+  },
+  {
+    id: "bicycle-crunch",
+    name: "Bicycle Crunch",
+    muscleGroup: "core",
+    equipment: "bodyweight",
+    difficulty: "beginner",
+    defaultSets: 3,
+    defaultReps: "20",
+    restSeconds: 45,
+    instructions: [
+      "Lie on your back with hands lightly behind your head.",
+      "Bring opposite elbow toward opposite knee in a controlled pedaling motion.",
+    ],
+    commonMistakes: ["Pulling on the neck", "Rushing reps"],
+    alternatives: ["russian-twist", "dead-bug"],
+  },
 
   // ================= CARDIO & FULL BODY (6) =================
   {
